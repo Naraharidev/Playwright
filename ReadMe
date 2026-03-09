@@ -22,6 +22,10 @@ Inspector Tools: Helps debugs test by showing click points and verifying locator
 Code Generation(Code gen tool): the codegen tool records our actions and converts them into test scripts in any supported language.
 Tracing(Trace Viewer): Captures screenshots, records video, retries flaky tests, and logs steps automatically. Capture all the information to investigate the test failure.
 
-
-
-
+Why TypeScript ?
+JavaScript (ES3,ES4,ES5,ES6) those are version of javascripts.
+ES-> ECMASCript(ES) is the standard to which all javascript code must comply.
+TypeScript - superset of javascript. 
+A vendor such as Microsoft cannot add features to the javascript language without breaking ECMASCrit compliance.
+In contrast, with Typescript, microsoft can add new feature it wants, so long as the generated javascripts is ECMAScript-Compliant.
+The gives Microsoft all the freedom in the world to make typescript as feature-full as any other programming language.
