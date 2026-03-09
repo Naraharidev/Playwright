@@ -1,1 +1,27 @@
 Learning Playwright with TypeScript
+
+playwright:  It is an open-source tool by Microsoft for automating web browser testing and API testing. It is a framework for automating web browser, enabling end-to-end testing. It is an open source Node.js library.
+End to End testing: It means complete testing including web, mobile and API testing.
+Node.js is an open-source, cross-platform javaScript runtime environment
+
+Features:
+Cross Browser: work with chromiu (chrome,edge),Firefox,webkit(safari)
+cross-platform: run on widnows, mac, and linux
+cross-language: you can write tests in javaScript, typescript, java, python or c#.
+
+Test mobile web: supports mobile testin for chrome and safari.
+API Testing: Playwright includes build-in API testing, allowing you to test backend APIs together.
+
+Automatic Waiting(Auto-wait): Playwright watis for elements to be ready before performing actions, reducing test flakiness.
+
+Hadles complex elements: Easily interacts with shadow DOM elements, which are tricky for other tools.
+parallel execution: support running tests simultaneously in multiple browser instance for faster execution.
+Build-in reporters: provides various report formats like HTML,JSON,Junit< and more. Support third-party reporting tools like Allure.
+
+Inspector Tools: Helps debugs test by showing click points and verifying locators in real time.
+Code Generation(Code gen tool): the codegen tool records our actions and converts them into test scripts in any supported language.
+Tracing(Trace Viewer): Captures screenshots, records video, retries flaky tests, and logs steps automatically. Capture all the information to investigate the test failure.
+
+
+
+
