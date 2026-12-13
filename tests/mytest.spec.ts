@@ -10,6 +10,9 @@ import {test,expect} from "@playwright/test";
 // })
 
 //fixture - global variable  :  page,browser
-test('Verify the page title',({page})=>{
-    page.goto('https://rahulshettyacademy.com/AutomationPractice/')
-})
+test('Verify the page title',async({page})=>{
+    await page.goto('https://rahulshettyacademy.com/AutomationPractice/')
+    let tit:string= await page.title()
+    console.log(tit)
+    await expect(page).toHaveTitle("Practice Page")
+}) 
