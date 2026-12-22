@@ -49,6 +49,8 @@ test.only('Check Box actions',async({page})=>{
         await chBox.check()
         await expect(chBox).toBeChecked()
     }
+
+    await page.waitForTimeout(2000)
     //3.uncheck last 3 checkboxes and assert
 
      for(const chBox of checkBoxes.slice(-3))
@@ -56,7 +58,35 @@ test.only('Check Box actions',async({page})=>{
         await chBox.uncheck()
         await expect(chBox).not.toBeChecked()
     }
+    
+    await page.waitForTimeout(2000)
+    //4. check if unchecked.uncheck if checked.
+     for(const chBox of checkBoxes)
+    {
+        if(await chBox.isChecked()){
+            await chBox.uncheck()
+            await expect(chBox).not.toBeChecked()
+        
+        }
 
+        else{
+            await chBox.check()
+            await expect(chBox).toBeChecked()
+        }
 
+    }
+    await page.waitForTimeout(2000)
+     //5. select the check box based on the value.
+
+     const day:string='Wednesday'
+     for(const label of days)
+     {
+        if(label.toLowerCase()===day.toLowerCase())
+        {
+            const ch:Locator=page.getByLabel(label)
+            await ch.check()
+            await expect(ch).toBeChecked()
+        }
+     }
     await page.waitForTimeout(3000)
 })
