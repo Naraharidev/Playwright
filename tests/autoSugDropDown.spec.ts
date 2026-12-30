@@ -21,5 +21,18 @@ test("auto suggest dropdown",async({page})=>{
     {
         console.log(await options.nth(i).textContent());
     }
+
+    for(let i=0;i<count;i++)
+    {
+        const text:string=await options.nth(i).innerText()
+        console.log(text)
+        if(text==="smart tv")
+        {
+          //  options.nth(i).click()
+            break
+        }
+
+    }
+    
     await page.waitForTimeout(5000)
 })
